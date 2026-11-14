@@ -611,7 +611,7 @@ func main() {
 				}
 			}
 
-			if epoch%10000 == 0 {
+			if epoch%100 == 0 {
 				fmt.Printf("Epoch %d, Erreur (MSE): %.6f\n", epoch, sommeErreur/float64(len(trainData)))
 			}
 		}
